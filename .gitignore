@@ -1,0 +1,9 @@
+.env
+resume.pdf
+resume.docx
+data/
+logs/
+__pycache__/
+*.pyc
+*.log
+.vscode/
